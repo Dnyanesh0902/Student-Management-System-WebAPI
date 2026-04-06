@@ -155,7 +155,7 @@ DELETE /api/student/{id}
 ### 1️⃣ Clone Repository
 
 ```
-git clone <your-repo-link>
+git clone https://github.com/Dnyanesh0902/Student-Management-System-WebAPI.git
 ```
 
 ---
