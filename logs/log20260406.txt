@@ -1,0 +1,31 @@
+2026-04-06 12:34:22.288 +05:30 [INF] User profile is available. Using '/Users/dnyaneshwarkokate/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+2026-04-06 12:34:22.478 +05:30 [INF] Now listening on: https://localhost:7204
+2026-04-06 12:34:22.479 +05:30 [INF] Now listening on: http://localhost:5025
+2026-04-06 12:34:22.480 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 12:34:22.480 +05:30 [INF] Hosting environment: Development
+2026-04-06 12:34:22.480 +05:30 [INF] Content root path: /Users/dnyaneshwarkokate/Desktop/Assesment/Student_Management_System/Student_Management_System
+2026-04-06 12:34:23.614 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7204/swagger/index.html - null null
+2026-04-06 12:34:23.659 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7204/swagger/index.html - 200 null text/html;charset=utf-8 45.404ms
+2026-04-06 12:34:23.753 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7204/swagger/v1/swagger.json - null null
+2026-04-06 12:34:23.792 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7204/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.9234ms
+2026-04-06 12:34:44.502 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7204/api/Auth/login - application/json 48
+2026-04-06 12:34:44.553 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.AuthController.Login (Student_Management_System)'
+2026-04-06 12:34:44.568 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Student_Management_System.Models.LoginModel) on controller Student_Management_System.Controllers.AuthController (Student_Management_System).
+2026-04-06 12:34:45.002 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@__model_Username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[PasswordHash], [u].[Username]
+FROM [users] AS [u]
+WHERE [u].[Username] = @__model_Username_0
+2026-04-06 12:34:45.288 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 12:34:45.291 +05:30 [INF] Executed action Student_Management_System.Controllers.AuthController.Login (Student_Management_System) in 722.419ms
+2026-04-06 12:34:45.292 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.AuthController.Login (Student_Management_System)'
+2026-04-06 12:34:45.294 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7204/api/Auth/login - 200 null application/json; charset=utf-8 791.5857ms
+2026-04-06 12:35:10.157 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7204/api/Student - null null
+2026-04-06 12:35:10.212 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentController.GetAllStudent (Student_Management_System)'
+2026-04-06 12:35:10.217 +05:30 [INF] Route matched with {action = "GetAllStudent", controller = "Student"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllStudent() on controller Student_Management_System.Controllers.StudentController (Student_Management_System).
+2026-04-06 12:35:10.229 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 12:35:10.237 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Student_Management_System.Models.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 12:35:10.240 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentController.GetAllStudent (Student_Management_System) in 22.8097ms
+2026-04-06 12:35:10.240 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentController.GetAllStudent (Student_Management_System)'
+2026-04-06 12:35:10.240 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7204/api/Student - 200 null application/json; charset=utf-8 82.6347ms
